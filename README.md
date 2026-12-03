@@ -12,7 +12,7 @@ Esta entrega del curso de **Programación de Base de Datos** corresponde a la fa
 | **Modelo conceptual de alto nivel** | [02-modelo-conceptual.md](./02-modelo-conceptual.md) |
 | **16 Requisitos funcionales** | [03-requisitos-funcionales.md](./03-requisitos-funcionales.md) |
 | **16 Historias de usuario** | [04-historias-usuario.md](./04-historias-usuario.md) |
-| **Modelo entidad-relación (3FN)** | [MER completo](./docs/mer/mer-completo.md) · [Imagen](./docs/mer/mer-completo.png) · [MER por módulos](./docs/mer/mer-por-modulos.md) |
+| **Modelo entidad-relación (3FN)** | [MER completo](./docs/mer/mer-completo.md) · [MER por módulos](./docs/mer/mer-por-modulos.md) |
 | **Normalización** | [Validación de 3FN](./docs/mer/validacion-3fn.md) |
 | **Diccionario de datos** | [Diccionario de Datos y MER (PDF)](./docs/Diccionario%20de%20Datos%20y%20MER%20%E2%80%94%20Asfaleia%20(3FN).pdf) |
 | **Prototipos de bajo nivel** | [Wireframes de datos](./docs/Wireframes/) |

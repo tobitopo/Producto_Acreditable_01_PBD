@@ -12,5 +12,3 @@ Esta entrega del curso de Programación de Base de Datos corresponde a la fase d
 | Normalización | [Validación de 3FN](docs/mer/validacion-3fn.md) |
 | Diccionario de datos | [Diccionario de Datos y MER (PDF)](Diccionario%20de%20Datos%20y%20MER%20%E2%80%94%20Asfaleia%20%283FN%29.pdf) |
 | Prototipos | [Wireframes de datos (PDF)](Asfaleia%20-%20Wireframes%20de%20datos.pdf) |
-
-Queda pendiente incorporar la matriz de trazabilidad de los 16 requerimientos funcionales y sus 16 historias de usuario. La implementación SQL corresponde a la siguiente fase.

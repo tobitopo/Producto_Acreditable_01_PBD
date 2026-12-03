@@ -27,6 +27,7 @@ Producto_Acreditable_01_PBD/
 ├── 03-requisitos-funcionales.md
 ├── 04-historias-usuario.md
 └── docs/
-    ├── mer/                   # MER completo, por módulos, imagen y validación 3FN
-    └── ...                    # Diccionario de datos (PDF) y wireframes
+    ├── mer/                   # MER completo, por módulos, y validación 3FN
+    └── Wireframes/            # Wireframes de bajo nivel
+    └── ...                    # Diccionario de datos (PDF)
 ```

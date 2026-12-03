@@ -3,7 +3,12 @@
 
 > **Proyecto:** Asfaleia — Plataforma de Ciberseguridad para Personas y Empresas  
 > **Motor de Base de Datos:** Microsoft SQL Server (Diseño normalizado hasta 3FN)  
-> **Equipo:** 4 integrantes  
+> **Equipo:**
+> - Rodriguez Dominguez Alejandro Fabian
+> - Saldaña Zamora Sarai Esther
+> - Vélez Cornejo Julio César
+> - Ynoquio Pintado Juan Christopher Alessandro
+>   
 > **Documentos relacionados:** `02-modelo-conceptual.md`, `03-requisitos-funcionales.md`, `04-historias-usuario.md`
 
 ---

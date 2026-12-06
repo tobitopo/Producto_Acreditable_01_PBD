@@ -8,8 +8,8 @@
 
 ## Dominio A · Clientes, Acceso y Cobertura
 
-### RF01 — Gestión de Ficha de Cliente
-El sistema debe permitir registrar, consultar, actualizar y suspender fichas de clientes, diferenciando entre personas naturales y empresas mediante tipo y número de documento único, datos de contacto y fecha de registro.
+### RF01 — Administración de Datos del Cliente
+El sistema debe permitir registrar, consultar, actualizar y suspender datos de clientes, diferenciando entre personas naturales y empresas mediante tipo y número de documento único, datos de contacto y fecha de registro.
 - **Entidades involucradas:** `Cliente`
 - **Regla de negocio:** El `numero_documento` debe ser único en todo el sistema.
 
